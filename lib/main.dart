@@ -80,9 +80,9 @@ class _SplashScreenState extends State<SplashScreen>
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text(
-              'رهبار',
+              'المهندس موسى الموسوي',
               style: GoogleFonts.cairo(
-                fontSize: 48,
+                fontSize: 32,
                 fontWeight: FontWeight.bold,
                 color: const Color(0xFFD4A54B),
               ),
@@ -298,7 +298,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 15),
       child: Text(
-        'تم تصميم البرنامج بواسطة رهبار',
+        'تم تصميم البرنامج بواسطة المهندس موسى الموسوي',
         style: GoogleFonts.cairo(
           fontSize: 14,
           color: const Color(0xFFB4A078),
